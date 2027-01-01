@@ -1,6 +1,10 @@
-# JARVIS 0.6 • Android hybrid beta
+# JARVIS 0.7 • Android hybrid beta
 
-[Download the signed ARM64 APK](https://raw.githubusercontent.com/shivamsoni820/JARVIS/main/Jarvis-0.6.apk)
+[Download the signed ARM64 APK](https://raw.githubusercontent.com/shivamsoni820/JARVIS/main/Jarvis-0.7.apk)
+
+## Calls and WhatsApp
+
+Unlock your phone and choose Talk → Call or WhatsApp. Try “Hari ko call karo” or “WhatsApp Hari: See you at five”. Select a phone number from contacts or type one. You can save an optional local shortcut for that name. Check the number and message before opening the dialer or WhatsApp. The final call or send is manual. For WhatsApp, Indian mobile numbers default to +91. Enter an explicit country code for other regions. This feature has not been tested on a physical phone.
 
 ## Talk mode
 
@@ -18,4 +22,4 @@ Local greetings, time and battery need no AI account. Use Home → AI setup for 
 
 This build has not been validated on physical hardware. Notes and tasks remain in app storage. Do not use for sensitive data. Speech packs and audio routing vary by device.
 
-SHA-256 `fd6d857835af6ce6374f2f6a9baa6adc6d5233c4c35c46f974a5a88bf22cc63d`
+SHA-256 `67833143499feae356e2c7db9f9bbccfae0ac6ef7b5b2575cc0c4f84a9ada94c`
