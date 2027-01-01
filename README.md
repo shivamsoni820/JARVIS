@@ -1,7 +1,13 @@
-# JARVIS 0.2
+# JARVIS 0.3 • Android hybrid beta
 
-[Download the Android test APK](https://raw.githubusercontent.com/shivamsoni820/JARVIS/main/Jarvis-0.2.apk)
+[Download the signed ARM64 APK](https://raw.githubusercontent.com/shivamsoni820/JARVIS/main/Jarvis-0.3.apk)
 
-This experimental build tests a 10-minute microphone session with the screen off. Train with three repetitions of “Jarvis” in a quiet room. Wait for Listening, lock the phone, then say “Jarvis”. A match triggers vibration and a spoken greeting. Use the notification to stop early. Wake matching does not verify identity or unlock the phone.
+1. Try **Test voice** before training. Check media volume and the Bluetooth output if the bundled greeting is silent.
+2. Tap **Train** and say Jarvis when prompted. Pause two seconds between words. Once Listening appears, say Jarvis again. Try time or battery after the greeting on Android 12+ with on-device speech recognition. Stop the 10-minute test from the notification. The microphone stays active during this test. The display stays locked. Sound matching does not authenticate a person.
+3. **AI setup** lets you add a session-only Gemini key for online prompts. Use a project without billing. Google free-tier limits and data terms apply. Never share a key here.
+4. For local answers download [Gemma 3 1B](https://huggingface.co/litert-community/Gemma3-1B-IT) after accepting the model terms. Import gemma3-1b-it-int4.task (554661243 bytes). Use Ask AI and select Offline. A failed Gemini request can fall back to the imported model. Local inference needs sufficient free memory.
+5. The keyboard supports battery, time, date, calculator, alarm, tasks and notes without either AI provider. The optional morning greeting requires an active session and first unlock between 5 AM and noon.
 
-SHA-256 `b5c6338ab290645363bc7e997b9cfc755d126f8340bb28b8547e5a20326f8960`
+This build has not been validated on physical hardware. Notes and tasks remain in app storage. Do not use for sensitive data. Speech packs and audio routing vary by device.
+
+SHA-256 `b3987c8da7a8f0d4aff280dff538de1b2c7570b27d2a7916270877af4d4b2181`
